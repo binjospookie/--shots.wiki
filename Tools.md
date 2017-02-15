@@ -24,4 +24,12 @@ Want to leave a short message? Text is your choice.
 ## Sticker
 It's a way to show emotions on screenshot.
 ![Example of usage Sticker](http://bit.ly/2kp1Hu9)
- 
+
+## Default
+Used to exit from editing. Can be caused from menu and with helping of shortcuts.
+____
+## Pay attention 
+
+* For Arrow, Pen and Rect you can choose color on settings.
+* For text you can choose font-size and color, when you editing this element.
+* There are for then 15 types of stickers.
