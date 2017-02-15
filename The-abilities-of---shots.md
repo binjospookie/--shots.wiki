@@ -1,4 +1,4 @@
-* tools
+* [tools](https://github.com/binjospookie/--shots/wiki/Tools)
 * ways to save your screenshot
 * integrate with services
 * settings
