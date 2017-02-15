@@ -3,4 +3,3 @@
 * [integrate with services](https://github.com/binjospookie/--shots/wiki/Integrate-with-services)
 * [settings](https://github.com/binjospookie/--shots/wiki/Settings)
 * [shortcuts](https://github.com/binjospookie/--shots/wiki/Shortcuts)
-* more
