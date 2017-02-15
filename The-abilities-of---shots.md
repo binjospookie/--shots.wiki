@@ -3,3 +3,4 @@
 * integrate with services
 * settings
 * shortcuts
+* more
