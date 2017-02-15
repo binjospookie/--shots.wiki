@@ -19,15 +19,15 @@ We put to your clipboard your screenshot and you can just insert it where you ne
 
 ## to Dropbox
 You can authorize --shots to Dropbox, and the app will create a separate folder where you can save screenshots.
-See ***integrate with services*** for more details.
+See [integrate with services](https://github.com/binjospookie/--shots/wiki/Integrate-with-services) for more details.
 
 ## to Imgur
 You can authorize --shots to Imgur,and we will be able to save your screenshots to your account and put link to saves screenshot to clipboard.
-See ***integrate with services*** for more details.
+See [integrate with services](https://github.com/binjospookie/--shots/wiki/Integrate-with-services) for more details.
 
 ## Social network
 You could post your screenshots from --shots to Facebook, Twitter, VKontakte from --shots.
 ___
 
 ## Pay attention
-You can combine ways of saving in settings.
+You can combine ways of saving in [settings](https://github.com/binjospookie/--shots/wiki/Settings).
